@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large raw/temp data (>100 MB) and OS files
+data/raw/*.csv.gz
+data/raw/*_large*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Oracle / SQL*Loader temp logs
+sql/*.log
+sql/*.bad
+sql/*.dsc
+*.wallet/

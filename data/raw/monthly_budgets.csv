@@ -1,0 +1,61 @@
+year,month,month_key,category,allocated_budget,warning_threshold_pct,currency
+2026,1,2026-01,Rent & Housing,17500.0,85.0,INR
+2026,1,2026-01,Groceries,15000.0,85.0,INR
+2026,1,2026-01,Food & Dining,9500.0,85.0,INR
+2026,1,2026-01,Transport & Fuel,8500.0,85.0,INR
+2026,1,2026-01,Utilities & Bills,4000.0,85.0,INR
+2026,1,2026-01,Shopping & Apparel,18000.0,85.0,INR
+2026,1,2026-01,Healthcare & Pharmacy,4500.0,85.0,INR
+2026,1,2026-01,Entertainment & Subscriptions,2800.0,85.0,INR
+2026,1,2026-01,Education & Books,2500.0,85.0,INR
+2026,1,2026-01,Misc/Uncategorised,1500.0,85.0,INR
+2026,2,2026-02,Rent & Housing,17500.0,85.0,INR
+2026,2,2026-02,Groceries,15000.0,85.0,INR
+2026,2,2026-02,Food & Dining,9500.0,85.0,INR
+2026,2,2026-02,Transport & Fuel,8500.0,85.0,INR
+2026,2,2026-02,Utilities & Bills,4000.0,85.0,INR
+2026,2,2026-02,Shopping & Apparel,18000.0,85.0,INR
+2026,2,2026-02,Healthcare & Pharmacy,4500.0,85.0,INR
+2026,2,2026-02,Entertainment & Subscriptions,2800.0,85.0,INR
+2026,2,2026-02,Education & Books,2500.0,85.0,INR
+2026,2,2026-02,Misc/Uncategorised,1500.0,85.0,INR
+2026,3,2026-03,Rent & Housing,17500.0,85.0,INR
+2026,3,2026-03,Groceries,15000.0,85.0,INR
+2026,3,2026-03,Food & Dining,9500.0,85.0,INR
+2026,3,2026-03,Transport & Fuel,8500.0,85.0,INR
+2026,3,2026-03,Utilities & Bills,4000.0,85.0,INR
+2026,3,2026-03,Shopping & Apparel,18000.0,85.0,INR
+2026,3,2026-03,Healthcare & Pharmacy,4500.0,85.0,INR
+2026,3,2026-03,Entertainment & Subscriptions,2800.0,85.0,INR
+2026,3,2026-03,Education & Books,2500.0,85.0,INR
+2026,3,2026-03,Misc/Uncategorised,1500.0,85.0,INR
+2026,4,2026-04,Rent & Housing,17500.0,85.0,INR
+2026,4,2026-04,Groceries,15000.0,85.0,INR
+2026,4,2026-04,Food & Dining,9500.0,85.0,INR
+2026,4,2026-04,Transport & Fuel,8500.0,85.0,INR
+2026,4,2026-04,Utilities & Bills,4000.0,85.0,INR
+2026,4,2026-04,Shopping & Apparel,18000.0,85.0,INR
+2026,4,2026-04,Healthcare & Pharmacy,4500.0,85.0,INR
+2026,4,2026-04,Entertainment & Subscriptions,2800.0,85.0,INR
+2026,4,2026-04,Education & Books,2500.0,85.0,INR
+2026,4,2026-04,Misc/Uncategorised,1500.0,85.0,INR
+2026,5,2026-05,Rent & Housing,17500.0,85.0,INR
+2026,5,2026-05,Groceries,15000.0,85.0,INR
+2026,5,2026-05,Food & Dining,9500.0,85.0,INR
+2026,5,2026-05,Transport & Fuel,8500.0,85.0,INR
+2026,5,2026-05,Utilities & Bills,4000.0,85.0,INR
+2026,5,2026-05,Shopping & Apparel,18000.0,85.0,INR
+2026,5,2026-05,Healthcare & Pharmacy,4500.0,85.0,INR
+2026,5,2026-05,Entertainment & Subscriptions,2800.0,85.0,INR
+2026,5,2026-05,Education & Books,2500.0,85.0,INR
+2026,5,2026-05,Misc/Uncategorised,1500.0,85.0,INR
+2026,6,2026-06,Rent & Housing,17500.0,85.0,INR
+2026,6,2026-06,Groceries,15000.0,85.0,INR
+2026,6,2026-06,Food & Dining,9500.0,85.0,INR
+2026,6,2026-06,Transport & Fuel,8500.0,85.0,INR
+2026,6,2026-06,Utilities & Bills,4000.0,85.0,INR
+2026,6,2026-06,Shopping & Apparel,18000.0,85.0,INR
+2026,6,2026-06,Healthcare & Pharmacy,4500.0,85.0,INR
+2026,6,2026-06,Entertainment & Subscriptions,2800.0,85.0,INR
+2026,6,2026-06,Education & Books,2500.0,85.0,INR
+2026,6,2026-06,Misc/Uncategorised,1500.0,85.0,INR
