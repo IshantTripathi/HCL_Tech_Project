@@ -1,0 +1,63 @@
+erDiagram
+    DIM_DATE ||--o{ FACT_EXPENSES : "date_key (1:N)"
+    DIM_CATEGORY ||--o{ FACT_EXPENSES : "category_id (1:N)"
+    DIM_PAYMENT_MODE ||--o{ FACT_EXPENSES : "payment_mode_id (1:N)"
+    DIM_CATEGORY ||--o{ FACT_BUDGET : "category_id (1:N)"
+
+    FACT_EXPENSES {
+        varchar2 transaction_id PK
+        number date_key FK
+        number category_id FK
+        number payment_mode_id FK
+        varchar2 transaction_time
+        varchar2 merchant
+        varchar2 description
+        varchar2 transaction_type
+        number is_refund
+        number is_uncategorised
+        varchar2 category_source
+        number abs_amount
+        number signed_amount
+        varchar2 spend_bucket
+        number month_end_flag
+        number late_month_end_flag
+        varchar2 currency
+    }
+
+    FACT_BUDGET {
+        number budget_id PK
+        number year
+        number month
+        varchar2 month_key
+        number category_id FK
+        number allocated_budget
+        number warning_threshold_pct
+        varchar2 currency
+    }
+
+    DIM_DATE {
+        number date_key PK
+        date full_date
+        number year
+        number quarter
+        number month
+        varchar2 month_key
+        varchar2 month_name
+        varchar2 month_short
+        number day
+        varchar2 day_of_week
+        number is_weekend
+        number is_month_end
+    }
+
+    DIM_CATEGORY {
+        number category_id PK
+        varchar2 category_name
+        varchar2 category_group
+    }
+
+    DIM_PAYMENT_MODE {
+        number payment_mode_id PK
+        varchar2 payment_mode_name
+        varchar2 channel_type
+    }
