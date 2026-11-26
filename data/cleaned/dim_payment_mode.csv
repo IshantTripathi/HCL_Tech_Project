@@ -1,0 +1,6 @@
+payment_mode_id,payment_mode_name,channel_type
+1,UPI,Digital Instant
+2,Credit Card,Credit
+3,Debit Card,Debit
+4,Net Banking,Bank Transfer
+5,Cash,Physical Cash

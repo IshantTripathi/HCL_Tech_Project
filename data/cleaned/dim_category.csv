@@ -1,0 +1,11 @@
+category_id,category_name,category_group
+1,Rent & Housing,Essential Fixed
+2,Groceries,Essential Living
+3,Food & Dining,Lifestyle & Dining
+4,Transport & Fuel,Commute & Travel
+5,Utilities & Bills,Essential Bills
+6,Shopping & Apparel,Discretionary Shopping
+7,Healthcare & Pharmacy,Health & Wellness
+8,Entertainment & Subscriptions,Leisure & Media
+9,Education & Books,Personal Growth
+10,Misc/Uncategorised,Unclassified

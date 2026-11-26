@@ -1,0 +1,4 @@
+transaction_id,transaction_date,transaction_time,merchant,description,category,payment_mode,amount,transaction_type,currency,notes,amount_num,parsed_date
+TXN-9901,2026-02-14,14:22:00,Unknown App,Failed gateway sync - null amount,Shopping & Apparel,UPI,,Expense,INR,Corrupted export row,,2026-02-14
+TXN-9902,INVALID_DATE,10:05:00,DMart,Corrupted date string,Groceries,Debit Card,540.0,Expense,INR,Corrupted export row,540.0,
+TXN-9903,2026-04-19,16:40:00,Test Merchant,Zero amount auth ping,Utilities & Bills,Credit Card,0.0,Expense,INR,Card verification ping,0.0,2026-04-19
